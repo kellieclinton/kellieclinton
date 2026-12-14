@@ -1,6 +1,6 @@
 # Hi, I'm Kellie Clinton 👋
 
-### 🔒 Former Cybersecurity Professional | 📊 Recent Data Science Master's Graduate
+### 🔒 Former Cybersecurity Professional | 📊 Recent Master's of Data Science Graduate
 
 I use advanced data analytics to manage a secure infrastructure. After spending 5 years securing systems and analyzing vulnerabilities in the cybersecurity domain, I returned to graduate school to specialize in Data Science. I excel at translating messy, complex datasets into production-ready statistical models and actionable business insights.
 
