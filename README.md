@@ -10,7 +10,7 @@ I use advanced data analytics to manage a secure infrastructure. After spending 
 
 ### 🍎 [Master's: Apple Quality Analysis: Predictive Weight Modeling](https://github.com/kellieclinton/Apple-Quality-Analysis)
 * **Tech Stack:** `R` | `RStudio` | `glmnet` | `MASS` | `tidyverse`
-* Evaluated biological and structural features driving generic engineering of fruit using advanced regularized machine learning techniques. 
+* Evaluated biological and structural features driving genetic engineering of fruit using advanced regularized machine learning techniques. 
 * Implemented cross-validated **LASSO, Ridge, and Elastic Net** regularization to eliminate multicollinearity and accurately isolate key variance drivers for most sellable fruit characteristics.
 
 ### 📦 [SEKO International Delivery Optimization Case Study](https://github.com/kellieclinton/SEKO-Data-Case-Study-International-Delivery-Optimization)
@@ -20,6 +20,11 @@ I use advanced data analytics to manage a secure infrastructure. After spending 
 ### 🛒 [Master's: Grocery Relational Database Architecture](https://github.com/kellieclinton/Grocery-Relational-Database-Project)
 * **Tech Stack:** `PostgreSQL` | `SQL` | `SQLAlchemy` | `Python`
 * Architected an end-to-end relational database schema designed to seamlessly scale and capture a store management system including customer management, inventory logistics, and real-time transaction processing.
+
+### 🩺 [Master's: Bayesian Diabetes Classification Modeling](https://github.com/kellieclinton/Bayesian-Ordinal-Logistic-Regression-of-Diabetes-Classification)
+* **Tech Stack:** `R` | `brms` | `Stan` | `loo` | `tidyverse`
+* Built cumulative ordinal logistic regression models via MCMC sampling to evaluate demographic, metabolic, and renal predictors of diabetes progression across 999 clinical patient records.
+* Verified convergence ($\hat{R} \leq 1.002$), performed LOO-CV model comparison ($\Delta\text{ELPD} = 18.6$), and conducted prior sensitivity analyses to confirm BMI, age, cholesterol, VLDL, and triglycerides as primary risk drivers.
 
 ---
 
